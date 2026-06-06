@@ -19,7 +19,9 @@
             "require": "./dist/index.cjs"
         }
     },
-    "files": ["dist"],
+    "files": [
+        "dist"
+    ],
     "scripts": {
         "prepublishOnly": "bunx pkgroll"
     },
@@ -30,6 +32,7 @@
         "@biomejs/biome": "^1.9.4",
         "@types/bun": "latest",
         "@ws-asyncapi/query-core": "^0.1.0",
-        "pkgroll": "^2.11.2"
+        "pkgroll": "^2.11.2",
+        "typescript": "^5.8.2"
     }
 }
