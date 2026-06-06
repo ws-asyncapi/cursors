@@ -1,0 +1,35 @@
+{
+    "name": "@ws-asyncapi/cursors",
+    "version": "0.1.0",
+    "description": "Opt-in live-cursors helper for ws-asyncapi — a smoothed, framework-agnostic store over presence (works with the react/solid bindings via useStore/fromStore)",
+    "license": "MIT",
+    "type": "module",
+    "author": {
+        "url": "https://github.com/kravetsone",
+        "name": "kravets"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ws-asyncapi/cursors.git"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "files": ["dist"],
+    "scripts": {
+        "prepublishOnly": "bunx pkgroll"
+    },
+    "peerDependencies": {
+        "@ws-asyncapi/query-core": "^0.1.0"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^1.9.4",
+        "@types/bun": "latest",
+        "@ws-asyncapi/query-core": "^0.1.0",
+        "pkgroll": "^2.11.2"
+    }
+}
